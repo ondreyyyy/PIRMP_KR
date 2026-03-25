@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="&lt;"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:layout_gravity="start"
+            android:padding="0dp"
+            android:textColor="?attr/colorPrimary"
+            android:contentDescription="Назад"/>
+
+        <TextView android:id="@+id/textName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="20sp"/>
+        <TextView android:id="@+id/textCategory" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textDescription" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textComposition" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textForm" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textIndications" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textContraindications" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textDosage" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textSideEffects" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textPrice" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/textStorage" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button
+            android:id="@+id/btnFavorite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить в избранное"/>
+    </LinearLayout>
+</ScrollView>

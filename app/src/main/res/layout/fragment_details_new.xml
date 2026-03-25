@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="&lt;"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            android:layout_gravity="start"
+            android:padding="0dp"
+            android:textColor="?attr/colorPrimary"
+            android:contentDescription="Назад"/>
+
+        <ImageView
+            android:id="@+id/imageMedicine"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_launcher_background"
+            android:background="@android:color/white"
+            android:layout_gravity="center"
+            android:contentDescription="Картинка препарата" />
+
+        <TextView android:id="@+id/textName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="20sp" android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/textCategory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@android:color/darker_gray"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="16dp">
+            <TextView android:id="@+id/labelComposition" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Состав:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textComposition" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelForm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Форма выпуска:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textForm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Описание:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelIndications" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Показания:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textIndications" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelContraindications" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Противопоказания:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textContraindications" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelDosage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Дозировка:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textDosage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelSideEffects" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Побочные эффекты:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textSideEffects" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Цена:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+            <View android:layout_width="match_parent" android:layout_height="8dp" />
+
+            <TextView android:id="@+id/labelStorage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Условия хранения:" android:textStyle="bold" android:textSize="16sp"/>
+            <TextView android:id="@+id/textStorage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnFavorite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавить в избранное"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
